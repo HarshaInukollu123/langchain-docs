@@ -71,3 +71,9 @@ TRIAGE_SYSTEM_PROMPT = (
 
 
 LANGSMITH_AGENT_NAME = "shopdesk"
+
+
+# Day 06: a customer who includes their email address (personal data).
+EMAIL_MESSAGE = (
+    "Where is order #1042? You can email me at sam.rivera@example.com if it is easier."
+)
