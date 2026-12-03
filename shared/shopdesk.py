@@ -77,3 +77,11 @@ LANGSMITH_AGENT_NAME = "shopdesk"
 EMAIL_MESSAGE = (
     "Where is order #1042? You can email me at sam.rivera@example.com if it is easier."
 )
+
+# Day 08: four different messages, so the graph has something to route.
+ROUTING_MESSAGES = [
+    CUSTOMER_MESSAGE,  # order #1042: delayed -> needs a human
+    "Hi, where is order #1043?",  # order is delivered -> normal reply
+    INBOX_MESSAGES[1],  # asks if wool hiking socks are in stock
+    "I want to speak to a manager about my last purchase.",  # asks for a person
+]
