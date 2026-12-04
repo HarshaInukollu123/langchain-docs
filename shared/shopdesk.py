@@ -85,3 +85,13 @@ ROUTING_MESSAGES = [
     INBOX_MESSAGES[1],  # asks if wool hiking socks are in stock
     "I want to speak to a manager about my last purchase.",  # asks for a person
 ]
+
+# Day 09: a reply that is too long (5 sentences). ShopDesk's rule is "at most
+# 3 sentences" (see SYSTEM_PROMPT), so a reviewer sends it back to be shortened.
+LONG_DRAFT_REPLY = (
+    "Thanks so much for reaching out! "
+    "Your Trail Runner running shoes shipped with SwiftShip but are delayed at the regional hub. "
+    "We expect them within 2 business days. "
+    "We are sorry for the wait. "
+    "Please let us know if there is anything else we can help with."
+)
